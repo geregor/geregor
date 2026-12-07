@@ -17,7 +17,7 @@ Python-разработчик: делаю **Telegram/VK-ботов, интегр
 | Проект | Что делает | Стек |
 |---|---|---|
 | [TgChatAutoAnswerer](https://github.com/geregor/TgChatAutoAnswerer) | Автоответчик для Telegram-чатов через LLM: веб-интерфейс, настройка личности, изображения, перевод | Python, FastAPI, Pyrogram |
-| [LineUP](https://github.com/geregor/LineUP) | Дипломный fullstack-проект: персональный планировщик с авторасписанием, аналитикой и Google Calendar | TypeScript, NestJS, Next.js, PostgreSQL |
+| [LineUP](https://github.com/geregor/LineUP) — [живое демо](https://lineup-frontend-aagd.onrender.com) | Дипломный fullstack-проект: персональный планировщик с авторасписанием, аналитикой и Google Calendar. Демо на бесплатном хостинге: первый запуск может занять до минуты | TypeScript, NestJS, Next.js, PostgreSQL |
 
 **Готовые шаблоны под заказ** — проверенная основа, адаптируется под вашу задачу за минуты (меньше сроков и риск):
 
